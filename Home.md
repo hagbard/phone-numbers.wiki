@@ -59,4 +59,4 @@ The `Phone Numbers` project aims to:
 
 *   Provide exemplar client libraries in several key languages and make it easy for contributors to provide implementations for their own languages.
     *   This will entail a comprehensive data-driven test suite.
-    *   Initially the library will be provided in Java and then Rust, with other languages to follow.
+    *   Initially the library will be provided in Java and TypeScript, with other languages to follow.
